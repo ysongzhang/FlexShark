@@ -1,6 +1,6 @@
 # FlexShark
 
-FlexShark is a framework for maliciously secure mixed-bitwidth transformer inference.
+FlexShark is a framework for maliciously secure mixed-bitwidth transformer inference, published at EAI CollaborateCom 2026, with Best Paper Award Runner-up.
 
 ## Building
 
@@ -82,3 +82,14 @@ Floating-point weights and inputs are automatically converted into fixed-point s
     - Regression: STS-B
 
 **See detailed instructions in:** [Accuracy Guide](acc.md).
+
+## Citation
+```
+@inproceedings{pub_2026_flexshark,
+  category = {publication},
+  title = {FlexShark: Maliciously Secure Mixed-Bitwidth Transformer Inference with Efficient Modulus Conversion},
+  author = {Zhang, Yansong and Chen, Xiaojun and Fan, Tingyu and Zhang, Qinghui and Chen, Xudong and Dong, Ye},
+  booktitle = {EAI International Conference on Collaborative Computing: Networking, Applications and Worksharing (CollaborateCom)},
+  year = {2026}
+}
+```
